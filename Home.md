@@ -141,8 +141,6 @@ Using that schema the code will create a Bundle, add pages and components into i
 
 <a href="https://justsayantan.files.wordpress.com/2019/03/5.jpg"><img class="size-full wp-image-774 alignnone" src="https://justsayantan.files.wordpress.com/2019/03/5.jpg" alt="" width="624" height="410" /></a>
 
-I have already uploaded the source code into GitHub. Check <a href="https://github.com/justsayantan/Tridion.Events.For.BundleCreation">this link</a> to download the source code.
-
 <em><u>Here is the Deployment Procedure:</u></em>
 <ul>
  	<li>Build the project.</li>
